@@ -1,0 +1,22 @@
+{
+  "homeTitle": "الرئيسية",
+  "greeting": "صباح الخير",
+  "subHeader": "إليك بعض الأخبار",
+  "categoryBusiness": "الأعمال",
+  "categoryGeneral": "عام",
+  "categorySports": "رياضة",
+  "categoryTechnology": "تكنولوجيا",
+  "categoryEntertainment": "ترفيه",
+  "categoryMedicine": "طب",
+  "categoryScience": "علوم",
+  "viewAll": "عرض الكل",
+  "appTitle": "تطبيق الأخبار",
+  "goHome": "الذهاب إلى الرئيسية",
+  "theme": "المظهر",
+  "dark": "ليلي",
+  "light": "نهاري",
+  "language": "اللغة",
+  "english": "الإنجليزية",
+  "arabic": "العربية"
+
+}

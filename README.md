@@ -42,13 +42,11 @@
 
 | Splash | Home | Details |
 | :---: | :---: | :---: |
-| <img width="200" height="400" alt="splash" src="PASTE_SPLASH_IMAGE_URL_HERE" /> | <img width="200" height="400" alt="home" src="PASTE_HOME_IMAGE_URL_HERE" /> | <img width="200" height="400" alt="details" src="PASTE_DETAILS_IMAGE_URL_HERE" /> |
+| <img width="200" height="400" alt="splash" src="https://github.com/user-attachments/assets/87b61fbd-eb5a-4082-bdac-9c9ccfe84dd2" /> | <img width="200" height="400" alt="home" src="https://github.com/user-attachments/assets/c107e2cf-2819-43e5-ba5d-52fa565cd338" /> | <img width="200" height="400" alt="details" src="https://github.com/user-attachments/assets/76bf5311-3c70-4485-980c-b741388c48f4" /> |
 
 | Dark Mode | Arabic (RTL) |
 | :---: | :---: |
-| <img width="200" height="400" alt="dark mode" src="PASTE_DARK_MODE_IMAGE_URL_HERE" /> | <img width="200" height="400" alt="arabic" src="PASTE_ARABIC_IMAGE_URL_HERE" /> |
-
-> Replace each `PASTE_..._URL_HERE` placeholder with the actual screenshot link (e.g. a GitHub `user-attachments` asset URL).
+| <img width="200" height="400" alt="dark mode" src="https://github.com/user-attachments/assets/8ff15eb1-3ae1-4858-a767-54eb35288634" /> | <img width="200" height="400" alt="arabic" src="https://github.com/user-attachments/assets/687870d9-07e6-45aa-9b82-18a4eb522320" /> |
 
 ---
 

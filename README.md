@@ -1,21 +1,49 @@
 # News App
 
-A Flutter application that displays news.
+A professional Flutter news application that fetches and displays the latest news articles from various sources.
 
-## Features
-- Localized in English and Arabic.
-- Dark and Light themes.
-- View news details.
+## 🚀 Features
+- **Modern UI**: Clean and intuitive user interface.
+- **Dynamic Theming**: Supports both **Light** and **Dark** modes.
+- **Multi-language**: Fully localized in **English** and **Arabic** using `easy_localization`.
+- **State Management**: Efficient state handling using `provider`.
+- **API Integration**: Fetches real-time data using the `http` package.
+- **Image Caching**: Optimized image loading with `cached_network_image`.
+- **Details View**: In-depth view for each news article.
 
-## Getting Started
+## 🛠️ Tech Stack
+- **Flutter** & **Dart**
+- **Provider** (State Management)
+- **Easy Localization** (Internationalization)
+- **HTTP** (Networking)
+- **Cached Network Image** (Image Handling)
 
-This project is a starting point for a Flutter application.
+## 📦 Installation & Setup
 
-A few resources to get you started if this is your first Flutter project:
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/shadyabdallah241/news_app.git
+   ```
+2. **Navigate to the project directory**:
+   ```bash
+   cd news_app
+   ```
+3. **Install dependencies**:
+   ```bash
+   flutter pub get
+   ```
+4. **Run the app**:
+   ```bash
+   flutter run
+   ```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 📂 Project Structure
+- `lib/api/`: API service and constants.
+- `lib/models/`: Data models for news and categories.
+- `lib/provider/`: State management logic.
+- `lib/screens/`: App screens (Splash, Home, Details).
+- `lib/widgets/`: Reusable UI components.
+- `assets/translations/`: Localization files.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+Developed by [Shady Abdallah](https://github.com/shadyabdallah241)
